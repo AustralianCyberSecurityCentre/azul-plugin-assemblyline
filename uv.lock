@@ -202,7 +202,7 @@ test-utils = [
 
 [[package]]
 name = "azul-security"
-version = "14.0.12"
+version = "14.0.14"
 source = { registry = "https://devpi.acsc.internal/azul/stable/" }
 dependencies = [
     { name = "azul-bedrock" },
@@ -213,7 +213,7 @@ dependencies = [
     { name = "pydantic-settings" },
 ]
 wheels = [
-    { url = "https://devpi.acsc.internal/azul/stable/+f/17d/3bf8d47ae3fd3/azul_security-14.0.12-py3-none-any.whl", hash = "sha256:17d3bf8d47ae3fd3c726a7364c5a7330d1d2cef1cf8c71750277f8ada55165b1" },
+    { url = "https://devpi.acsc.internal/azul/stable/+f/0f3/4270484e1caa5/azul_security-14.0.14-py3-none-any.whl", hash = "sha256:0f34270484e1caa55d67d996ff97adf1db863b569f0036af0a2a732d16307b3b" },
 ]
 
 [[package]]
