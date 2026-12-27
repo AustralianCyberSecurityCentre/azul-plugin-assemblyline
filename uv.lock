@@ -81,7 +81,7 @@ wheels = [
 
 [[package]]
 name = "azul-bedrock"
-version = "14.0.40"
+version = "14.0.42"
 source = { registry = "https://devpi.acsc.internal/azul/stable/" }
 dependencies = [
     { name = "babel" },
@@ -99,7 +99,7 @@ dependencies = [
     { name = "yara-x" },
 ]
 wheels = [
-    { url = "https://devpi.acsc.internal/azul/stable/+f/902/6d5376d528310/azul_bedrock-14.0.40-py3-none-any.whl", hash = "sha256:9026d5376d528310a11081b2d8b9acff4d505db641da109b412b02f523312cee" },
+    { url = "https://devpi.acsc.internal/azul/stable/+f/d31/acc947730cf1a/azul_bedrock-14.0.42-py3-none-any.whl", hash = "sha256:d31acc947730cf1a93792a57804000234dda7c7f1ee8cdf6ef28f131ff3a18de" },
 ]
 
 [package.optional-dependencies]
@@ -206,7 +206,7 @@ test-utils = [
 
 [[package]]
 name = "azul-security"
-version = "14.0.18"
+version = "14.0.20"
 source = { registry = "https://devpi.acsc.internal/azul/stable/" }
 dependencies = [
     { name = "azul-bedrock" },
@@ -217,7 +217,7 @@ dependencies = [
     { name = "pydantic-settings" },
 ]
 wheels = [
-    { url = "https://devpi.acsc.internal/azul/stable/+f/97b/bf42fc1f9968d/azul_security-14.0.18-py3-none-any.whl", hash = "sha256:97bbf42fc1f9968d237ecfd14f268410e2892f3ef54ee6fd9c5fe11fea73f141" },
+    { url = "https://devpi.acsc.internal/azul/stable/+f/53a/4cf0bac2a3ca6/azul_security-14.0.20-py3-none-any.whl", hash = "sha256:53a4cf0bac2a3ca6a87e0eb0394a2d4468fee3f695d6444b6ea78eb8e884221f" },
 ]
 
 [[package]]
